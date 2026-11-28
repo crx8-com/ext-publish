@@ -1,0 +1,37 @@
+{
+  "name": "ext-publish",
+  "version": "0.1.0",
+  "description": "统一的浏览器扩展多商店发布 CLI，支持将已有 ZIP 包一键发布至 Chrome Web Store、Microsoft Edge Add-ons 和 Firefox AMO。",
+  "type": "module",
+  "bin": {
+    "ext-publish": "./dist/src/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "chrome-extension",
+    "edge-addons",
+    "firefox-addon",
+    "browser-extension",
+    "webstore",
+    "publish",
+    "cli"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
