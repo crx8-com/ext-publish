@@ -1,10 +1,10 @@
 {
   "name": "ext-publish",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "统一的浏览器扩展多商店发布 CLI，支持将已有 ZIP 包一键发布至 Chrome Web Store、Microsoft Edge Add-ons 和 Firefox AMO。",
   "type": "module",
   "bin": {
-    "ext-publish": "./dist/src/cli.js"
+    "ext-publish": "dist/src/cli.js"
   },
   "files": [
     "dist",
@@ -23,7 +23,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/crx8-com/ext-publish.git"
+    "url": "git+https://github.com/crx8-com/ext-publish.git"
   },
   "homepage": "https://github.com/crx8-com/ext-publish#readme",
   "bugs": {

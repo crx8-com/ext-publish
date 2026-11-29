@@ -6,7 +6,7 @@ import { publishToEdge } from "./stores/edge.js";
 import { publishToFirefox } from "./stores/firefox.js";
 import { inspectExtensionZip } from "./zip.js";
 
-const VERSION = "0.1.1";
+const VERSION = "0.1.2";
 
 function printHelp(): void {
   console.log(`
