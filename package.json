@@ -1,6 +1,6 @@
 {
   "name": "ext-publish",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "统一的浏览器扩展多商店发布 CLI，支持将已有 ZIP 包一键发布至 Chrome Web Store、Microsoft Edge Add-ons 和 Firefox AMO。",
   "type": "module",
   "bin": {
