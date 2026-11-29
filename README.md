@@ -16,11 +16,16 @@
 
 ---
 
-## 安装
+## 安装与使用
 
+### 方式一：无需安装，直接 `npx` 运行
 ```bash
-# 克隆并本地安装全局命令
-git clone <your-repo-url> ext-publish
+npx github:gybin02/ext-publish all --zip /tmp/my-ext-v1.2.0.zip --env ./.env
+```
+
+### 方式二：克隆并本地安装全局命令
+```bash
+git clone https://github.com/gybin02/ext-publish.git
 cd ext-publish
 npm install
 npm run build
@@ -123,7 +128,7 @@ jobs:
           EDGE_API_KEY: ${{ secrets.EDGE_API_KEY }}
           AMO_JWT_ISSUER: ${{ secrets.AMO_JWT_ISSUER }}
           AMO_JWT_SECRET: ${{ secrets.AMO_JWT_SECRET }}
-        run: npx ext-publish all --zip /tmp/extension.zip -n "Release ${{ github.ref_name }}"
+        run: npx github:gybin02/ext-publish all --zip /tmp/extension.zip -n "Release ${{ github.ref_name }}"
 ```
 
 ## License
